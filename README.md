@@ -1,18 +1,83 @@
-# 💫 About Me:
-Aspiring Java Full Stack Developer<br>Java | Spring Boot | React | MySQL<br>Building Full-Stack Applications<br>Open to Internship Opportunities
+👋 Hi, I'm Chunduru Sai
 
+Aspiring Java Backend Engineer | B.Tech IT 2027
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/chunduru-sai-a893b030b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:CHUNDURUSAI5@GMAIL.COM) 
+I'm a final-year Information Technology student passionate about software engineering and backend development.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=saichunduru5&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=saichunduru5&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=saichunduru5&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Currently focusing on building reliable backend applications using Java, Spring Boot and SQL.
+
+- 🔭 Interested in Backend Software Engineering.
+- 🌱 Learning Core Java, Spring Boot, REST APIs and Database Management.
+- 💻 Practicing Data Structures and Algorithms.
+- 🛠️ Building practical software engineering projects.
+- 🎯 Goal: Become a skilled Backend Software Engineer.
+- 📫 Email: chundurusai5@gmail.com
 
 ---
-[![](https://komarev.com/ghpvc/?username=saichunduru5&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+💻 Technical Skills
+
+Programming Languages
+
+"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"SQL" (https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+Backend Development
+
+"Spring Boot" (https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+"Spring" (https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+Frontend Technologies
+
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+Development Tools
+
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+🚀 Featured Projects
+
+1. Autonomous Examination Paper Generation and Cryptographic Verification Platform
+
+- Developed using Python and Django.
+- Implemented TF-IDF and Cosine Similarity for duplicate question detection.
+- Integrated QR-based and cryptographic verification.
+
+2. Smart Campus Management System
+
+- Campus management application.
+- Focus on programming and database concepts.
+
+3. Developer Twin AI
+
+- AI-focused software development project.
+
+---
+
+🌐 Connect With Me
+
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/chunduru-sai-a893b030b/)
+
+""Email" (https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:chundurusai5@gmail.com)
+
+---
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=saichunduru5&show_icons=true&theme=tokyonight&hide_border=true)
+
+"GitHub Streak" (https://streak-stats.demolab.com/?user=saichunduru5&theme=tokyonight&hide_border=true)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=saichunduru5&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+⭐ Always learning. Always building. Always improving.
